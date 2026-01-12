@@ -1,4 +1,4 @@
 # TejasVScode
 Link with vs code
 <br>
-I am the Author Tejas
+I am the Author - Tejas
